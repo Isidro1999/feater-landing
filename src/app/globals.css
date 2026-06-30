@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-feater-black: #000000;
+  --color-feater-bordeaux: #5b0c11;
+  --color-feater-red: #800008;
+  --color-feater-gray: #989898;
+  --color-feater-white: #ffffff;
+
+  --font-sans: var(--font-inter), "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-feater-black);
+  color: var(--color-feater-white);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-feater-red) 40%, transparent);
+  color: var(--color-feater-white);
+}
+
+/* Brand utilities */
+.feater-glow {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(128, 0, 8, 0.12) 0%,
+    transparent 70%
+  );
+}
+
+.feater-glow-bordeaux {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(91, 12, 17, 0.18) 0%,
+    transparent 65%
+  );
+}
+
+.feater-line-h {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(128, 0, 8, 0.6) 20%,
+    rgba(128, 0, 8, 0.6) 80%,
+    transparent
+  );
+}
+
+.feater-line-v {
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(128, 0, 8, 0.5) 30%,
+    rgba(128, 0, 8, 0.5) 70%,
+    transparent
+  );
+}
+
+.section-alt {
+  background: linear-gradient(
+    180deg,
+    rgba(91, 12, 17, 0.06) 0%,
+    transparent 100%
+  );
+}
+
+.section-dark {
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(91, 12, 17, 0.04) 50%,
+    transparent 100%
+  );
+}
